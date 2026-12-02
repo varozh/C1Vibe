@@ -1,0 +1,6 @@
+﻿Configuration.xml
+Interfaces\Полный.xml
+Interfaces\Полный\Ext\Interface.bin
+Reports\БЛ_ПовторныеОрдераПоПеремещениям.xml
+Reports\БЛ_ПовторныеОрдераПоПеремещениям\Templates\ОсновнаяСхемаКомпоновкиДанных.xml
+Reports\БЛ_ПовторныеОрдераПоПеремещениям\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml

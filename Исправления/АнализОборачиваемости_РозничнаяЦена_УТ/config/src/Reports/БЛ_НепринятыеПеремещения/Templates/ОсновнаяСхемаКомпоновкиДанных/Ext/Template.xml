@@ -1,0 +1,242 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Перемещение</dataPath>
+			<field>Перемещение</field>
+			<title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Перемещение</v8:content></v8:item></title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаПеремещения</dataPath>
+			<field>ДатаПеремещения</field>
+			<title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Дата перемещения</v8:content></v8:item></title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СкладОтправитель</dataPath>
+			<field>СкладОтправитель</field>
+			<title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Склад отправитель</v8:content></v8:item></title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СкладПолучатель</dataPath>
+			<field>СкладПолучатель</field>
+			<title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Склад</v8:content></v8:item></title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Ответственный</dataPath>
+			<field>Ответственный</field>
+			<title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Ответственный</v8:content></v8:item></title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Комментарий</dataPath>
+			<field>Комментарий</field>
+			<title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Комментарий</v8:content></v8:item></title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПринятоПолучателем</dataPath>
+			<field>ПринятоПолучателем</field>
+			<title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Флажок «Принято получателем»</v8:content></v8:item></title>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Формат</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>БЛ=Нет; БИ=Да</v8:content></v8:item></dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Количество</dataPath>
+			<field>Количество</field>
+			<title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Количество</v8:content></v8:item></title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Сумма</dataPath>
+			<field>Сумма</field>
+			<title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Сумма (розн.)</v8:content></v8:item></title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДнейБезПриемки</dataPath>
+			<field>ДнейБезПриемки</field>
+			<title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Дней без приёмки</v8:content></v8:item></title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НепроведенныйОрдер</dataPath>
+			<field>НепроведенныйОрдер</field>
+			<title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Непроведённый приходный ордер</v8:content></v8:item></title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Перемещений</dataPath>
+			<field>Перемещений</field>
+			<title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Перемещений</v8:content></v8:item></title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	П.Ссылка КАК Перемещение,
+	П.Дата КАК ДатаПеремещения,
+	П.СкладОтправитель КАК СкладОтправитель,
+	П.СкладПолучатель КАК СкладПолучатель,
+	П.Ответственный КАК Ответственный,
+	П.Комментарий КАК Комментарий,
+	П.ПринятоПолучателем КАК ПринятоПолучателем,
+	ЕСТЬNULL(Т.Количество, 0) КАК Количество,
+	ЕСТЬNULL(Т.Сумма, 0) КАК Сумма,
+	РАЗНОСТЬДАТ(П.Дата, &amp;ТекущаяДата, ДЕНЬ) КАК ДнейБезПриемки,
+	О.НепроведенныйОрдер КАК НепроведенныйОрдер,
+	1 КАК Перемещений
+ИЗ
+	Документ.ПеремещениеТоваров КАК П
+		ЛЕВОЕ СОЕДИНЕНИЕ (ВЫБРАТЬ
+			Пр.ДокументПеремещения КАК Перемещение,
+			МАКСИМУМ(ВЫБОР
+					КОГДА Пр.Проведен
+						ТОГДА 1
+					ИНАЧЕ 0
+				КОНЕЦ) КАК ЕстьПроведенный,
+			МАКСИМУМ(ВЫБОР
+					КОГДА Пр.Проведен
+						ТОГДА NULL
+					ИНАЧЕ Пр.Ссылка
+				КОНЕЦ) КАК НепроведенныйОрдер
+		ИЗ
+			Документ.ПриходныйОрдерНаТовары КАК Пр
+		ГДЕ
+			НЕ Пр.ПометкаУдаления
+			И Пр.ДокументПеремещения &lt;&gt; ЗНАЧЕНИЕ(Документ.ПеремещениеТоваров.ПустаяСсылка)
+			И Пр.ДокументПеремещения.Дата &gt;= &amp;ДатаНачала
+			И (&amp;ДатаОкончания = ДАТАВРЕМЯ(1, 1, 1)
+					ИЛИ Пр.ДокументПеремещения.Дата &lt;= &amp;ДатаОкончания)
+		СГРУППИРОВАТЬ ПО
+			Пр.ДокументПеремещения) КАК О
+		ПО П.Ссылка = О.Перемещение
+		ЛЕВОЕ СОЕДИНЕНИЕ (ВЫБРАТЬ
+			ТЧ.Ссылка КАК Ссылка,
+			СУММА(ТЧ.Количество * ТЧ.Коэффициент) КАК Количество,
+			СУММА(ТЧ.Сумма) КАК Сумма
+		ИЗ
+			Документ.ПеремещениеТоваров.Товары КАК ТЧ
+		ГДЕ
+			ТЧ.Ссылка.Дата &gt;= &amp;ДатаНачала
+			И (&amp;ДатаОкончания = ДАТАВРЕМЯ(1, 1, 1)
+					ИЛИ ТЧ.Ссылка.Дата &lt;= &amp;ДатаОкончания)
+		СГРУППИРОВАТЬ ПО
+			ТЧ.Ссылка) КАК Т
+		ПО П.Ссылка = Т.Ссылка
+ГДЕ
+	П.Проведен
+	И П.ВидОперации = ЗНАЧЕНИЕ(Перечисление.ВидыОперацийПеремещениеТоваров.ТоварыПродукцияПоОрдерам)
+	И П.Дата &gt;= &amp;ДатаНачала
+	И (&amp;ДатаОкончания = ДАТАВРЕМЯ(1, 1, 1)
+			ИЛИ П.Дата &lt;= &amp;ДатаОкончания)
+	И ЕСТЬNULL(О.ЕстьПроведенный, 0) = 0</query>
+	</dataSet>
+	<totalField>
+		<dataPath>Количество</dataPath>
+		<expression>Сумма(Количество)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>Сумма</dataPath>
+		<expression>Сумма(Сумма)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>Перемещений</dataPath>
+		<expression>Сумма(Перемещений)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ДнейБезПриемки</dataPath>
+		<expression>Максимум(ДнейБезПриемки)</expression>
+	</totalField>
+	<parameter>
+		<name>ДатаНачала</name>
+		<title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Дата начала</v8:content></v8:item></title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers><v8:DateFractions>DateTime</v8:DateFractions></v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+	</parameter>
+	<parameter>
+		<name>ДатаОкончания</name>
+		<title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Дата окончания</v8:content></v8:item></title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers><v8:DateFractions>DateTime</v8:DateFractions></v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+	</parameter>
+	<parameter>
+		<name>ТекущаяДата</name>
+		<title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Текущая дата</v8:content></v8:item></title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers><v8:DateFractions>DateTime</v8:DateFractions></v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>ТекущаяДата()</expression>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Непринятые перемещения</v8:content></v8:item></dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Перемещений</dcsset:field></dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Количество</dcsset:field></dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Сумма</dcsset:field></dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>ДнейБезПриемки</dcsset:field></dcsset:item>
+			</dcsset:selection>
+			<dcsset:filter>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">СкладПолучатель</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+				</dcsset:item>
+			</dcsset:filter>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Заголовок</dcscor:parameter>
+					<dcscor:value xsi:type="xs:string">Непринятые перемещения (без приходного ордера)</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>СкладПолучатель</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+				</dcsset:groupItems>
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+				<dcsset:item xsi:type="dcsset:StructureItemGroup">
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemField">
+							<dcsset:field>ДатаПеремещения</dcsset:field>
+							<dcsset:orderType>Asc</dcsset:orderType>
+						</dcsset:item>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Перемещение</dcsset:field></dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>СкладОтправитель</dcsset:field></dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Ответственный</dcsset:field></dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Количество</dcsset:field></dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Сумма</dcsset:field></dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>ДнейБезПриемки</dcsset:field></dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>НепроведенныйОрдер</dcsset:field></dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Комментарий</dcsset:field></dcsset:item>
+					</dcsset:selection>
+				</dcsset:item>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

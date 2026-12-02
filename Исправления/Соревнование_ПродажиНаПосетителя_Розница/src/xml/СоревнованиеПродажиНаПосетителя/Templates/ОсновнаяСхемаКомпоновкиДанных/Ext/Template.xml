@@ -1,0 +1,564 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField"><dataPath>Категория</dataPath><field>Категория</field><title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Категория</v8:content></v8:item></title></field>
+		<field xsi:type="DataSetFieldField"><dataPath>ГруппаРейтинга</dataPath><field>ГруппаРейтинга</field><title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Рейтинг</v8:content></v8:item></title></field>
+		<field xsi:type="DataSetFieldField"><dataPath>Куст</dataPath><field>Куст</field><title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Куст (территория)</v8:content></v8:item></title></field>
+		<field xsi:type="DataSetFieldField"><dataPath>Участник</dataPath><field>Участник</field><title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Участник</v8:content></v8:item></title></field>
+		<field xsi:type="DataSetFieldField"><dataPath>Должность</dataPath><field>Должность</field><title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Должность</v8:content></v8:item></title></field>
+		<field xsi:type="DataSetFieldField"><dataPath>Магазин</dataPath><field>Магазин</field><title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Салон</v8:content></v8:item></title></field>
+		<field xsi:type="DataSetFieldField"><dataPath>ДатаСмены</dataPath><field>ДатаСмены</field><title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Лучшая смена</v8:content></v8:item></title><appearance><dcscor:item xsi:type="dcsset:SettingsParameterValue"><dcscor:parameter>Формат</dcscor:parameter><dcscor:value xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>ДФ=dd.MM.yyyy</v8:content></v8:item></dcscor:value></dcscor:item></appearance></field>
+		<field xsi:type="DataSetFieldField"><dataPath>Продажи</dataPath><field>Продажи</field><title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Сумма продаж</v8:content></v8:item></title><appearance><dcscor:item xsi:type="dcsset:SettingsParameterValue"><dcscor:parameter>Формат</dcscor:parameter><dcscor:value xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>ЧДЦ=2</v8:content></v8:item></dcscor:value></dcscor:item></appearance></field>
+		<field xsi:type="DataSetFieldField"><dataPath>Посетителей</dataPath><field>Посетителей</field><title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Посетителей</v8:content></v8:item></title><appearance><dcscor:item xsi:type="dcsset:SettingsParameterValue"><dcscor:parameter>Формат</dcscor:parameter><dcscor:value xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>ЧДЦ=0</v8:content></v8:item></dcscor:value></dcscor:item></appearance></field>
+		<field xsi:type="DataSetFieldField"><dataPath>ПродавцовВСмене</dataPath><field>ПродавцовВСмене</field><title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Продавцов в смене</v8:content></v8:item></title><appearance><dcscor:item xsi:type="dcsset:SettingsParameterValue"><dcscor:parameter>Формат</dcscor:parameter><dcscor:value xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>ЧН=; ЧГ=0</v8:content></v8:item></dcscor:value></dcscor:item></appearance></field>
+		<field xsi:type="DataSetFieldField"><dataPath>Салонов</dataPath><field>Салонов</field><title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Салонов</v8:content></v8:item></title><appearance><dcscor:item xsi:type="dcsset:SettingsParameterValue"><dcscor:parameter>Формат</dcscor:parameter><dcscor:value xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>ЧН=; ЧГ=0</v8:content></v8:item></dcscor:value></dcscor:item></appearance></field>
+		<field xsi:type="DataSetFieldField"><dataPath>Показатель</dataPath><field>Показатель</field><title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Продажи на 1 посетителя</v8:content></v8:item></title><appearance><dcscor:item xsi:type="dcsset:SettingsParameterValue"><dcscor:parameter>Формат</dcscor:parameter><dcscor:value xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>ЧДЦ=2</v8:content></v8:item></dcscor:value></dcscor:item></appearance></field>
+		<field xsi:type="DataSetFieldField"><dataPath>Место</dataPath><field>Место</field><title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Место</v8:content></v8:item></title><appearance><dcscor:item xsi:type="dcsset:SettingsParameterValue"><dcscor:parameter>Формат</dcscor:parameter><dcscor:value xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>ЧГ=0</v8:content></v8:item></dcscor:value></dcscor:item></appearance></field>
+		<field xsi:type="DataSetFieldField"><dataPath>Премия</dataPath><field>Премия</field><title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Премия, руб.</v8:content></v8:item></title><appearance><dcscor:item xsi:type="dcsset:SettingsParameterValue"><dcscor:parameter>Формат</dcscor:parameter><dcscor:value xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>ЧДЦ=2; ЧН=</v8:content></v8:item></dcscor:value></dcscor:item></appearance></field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>// Отчет по приказу «Соревнование: сумма продаж на одного посетителя» (Розница, ноябрь 2026)
+// Магазины: только Business Line / BL / БЛ и «ОФИС» (ЦБР000144)
+ВЫБРАТЬ
+	М.Ссылка КАК Магазин
+ПОМЕСТИТЬ ВТ_ДопМагазины
+ИЗ
+	Справочник.Магазины КАК М
+ГДЕ
+	НЕ М.ЭтоГруппа
+	И НЕ М.ПометкаУдаления
+	И (М.Код = &quot;ЦБР000144&quot;
+			ИЛИ (М.Наименование ПОДОБНО &quot;%Business Line%&quot;
+					ИЛИ М.Наименование ПОДОБНО &quot;%BL%&quot;
+					ИЛИ М.Наименование ПОДОБНО &quot;%БЛ%&quot;)
+				И НЕ М.Наименование ПОДОБНО &quot;%SoLi%&quot;
+				И НЕ М.Наименование ПОДОБНО &quot;%Gesolin%&quot;)
+;
+
+////////////////////////////////////////////////////////////////////////////////
+// Кусты (территории). Сводные территории «Все регионы...» не являются кустами
+ВЫБРАТЬ
+	ТМ.Магазин КАК Магазин,
+	МАКСИМУМ(ТМ.Ссылка) КАК Куст
+ПОМЕСТИТЬ ВТ_Кусты
+ИЗ
+	Справочник.УмКо_Территории.Магазины КАК ТМ
+ГДЕ
+	НЕ ТМ.Ссылка.ПометкаУдаления
+	И НЕ ТМ.Ссылка.Наименование ПОДОБНО &quot;Все регионы%&quot;
+
+СГРУППИРОВАТЬ ПО
+	ТМ.Магазин
+;
+
+////////////////////////////////////////////////////////////////////////////////
+// Посетители за смену (день) = входы по счетчикам * коэффициент конверсии магазина
+// (коэффициент меньше 1 задан для магазинов с двумя счетчиками)
+ВЫБРАТЬ
+	МУ.Магазин КАК Магазин,
+	СП.Период КАК ДатаСмены,
+	СУММА(СП.КоличествоВходов) КАК Входов
+ПОМЕСТИТЬ ВТ_Входы
+ИЗ
+	РегистрСведений.УмКо_СтатистикаПосещаемости КАК СП
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ РегистрСведений.УмКо_МагазиныУстройства.СрезПоследних(&amp;ДатаОкончания, ) КАК МУ
+		ПО СП.Устройство = МУ.Устройство
+ГДЕ
+	СП.Период МЕЖДУ &amp;ДатаНачала И &amp;ДатаОкончания
+
+СГРУППИРОВАТЬ ПО
+	МУ.Магазин,
+	СП.Период
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	Вх.Магазин КАК Магазин,
+	Вх.ДатаСмены КАК ДатаСмены,
+	Вх.Входов * ЕСТЬNULL(МАКСИМУМ(КПИ.КоэффицентКонверсии), 1) КАК Посетителей
+ПОМЕСТИТЬ ВТ_Посетители
+ИЗ
+	ВТ_Входы КАК Вх
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.ПлановыеПоказателиKPIМагазинов КАК КПИ
+		ПО Вх.Магазин = КПИ.Магазин
+			И Вх.ДатаСмены &gt;= КПИ.ДатаНачала
+			И Вх.ДатаСмены &lt;= КПИ.ДатаОкончания
+			И КПИ.КоэффицентКонверсии &gt; 0
+
+СГРУППИРОВАТЬ ПО
+	Вх.Магазин,
+	Вх.ДатаСмены,
+	Вх.Входов
+;
+
+////////////////////////////////////////////////////////////////////////////////
+// Сотрудники в смене (по ежедневным отчетам)
+ВЫБРАТЬ РАЗЛИЧНЫЕ
+	ЕО.Магазин КАК Магазин,
+	НАЧАЛОПЕРИОДА(ЕО.Дата, ДЕНЬ) КАК ДатаСмены,
+	ЕО.Сотрудник КАК Сотрудник,
+	ВЫБОР
+		КОГДА ЕО.Сотрудник.Должность ПОДОБНО &quot;%ерриториальн%&quot;
+			ТОГДА &quot;ТМ&quot;
+		КОГДА ЕО.Сотрудник.Должность ПОДОБНО &quot;%иректор%&quot;
+			ТОГДА &quot;Директор&quot;
+		ИНАЧЕ &quot;Продавец&quot;
+	КОНЕЦ КАК Роль
+ПОМЕСТИТЬ ВТ_Смены
+ИЗ
+	Документ.ЕжедневныйОтчет КАК ЕО
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ ВТ_ДопМагазины КАК ДМ
+		ПО ЕО.Магазин = ДМ.Магазин
+ГДЕ
+	ЕО.Проведен
+	И ЕО.Дата МЕЖДУ &amp;ДатаНачала И &amp;ДатаОкончания
+;
+
+////////////////////////////////////////////////////////////////////////////////
+// Количество продавцов в смену (все сотрудники смены, кроме территориальных менеджеров)
+ВЫБРАТЬ
+	См.Магазин КАК Магазин,
+	См.ДатаСмены КАК ДатаСмены,
+	КОЛИЧЕСТВО(РАЗЛИЧНЫЕ См.Сотрудник) КАК ПродавцовВСмене
+ПОМЕСТИТЬ ВТ_ПродавцовВСмене
+ИЗ
+	ВТ_Смены КАК См
+ГДЕ
+	См.Роль &lt;&gt; &quot;ТМ&quot;
+
+СГРУППИРОВАТЬ ПО
+	См.Магазин,
+	См.ДатаСмены
+;
+
+////////////////////////////////////////////////////////////////////////////////
+// Продажи (чеки за смену за вычетом возвратов по чекам) по продавцам
+ВЫБРАТЬ
+	П.Склад.Магазин КАК Магазин,
+	НАЧАЛОПЕРИОДА(П.Период, ДЕНЬ) КАК ДатаСмены,
+	П.Продавец КАК Сотрудник,
+	СУММА(П.СтоимостьОборот) КАК Продажи
+ПОМЕСТИТЬ ВТ_ПродажиПродавцов
+ИЗ
+	РегистрНакопления.Продажи.Обороты(&amp;ДатаНачала, &amp;ДатаОкончания, Регистратор, ) КАК П
+ГДЕ
+	П.Регистратор ССЫЛКА Документ.ОтчетОРозничныхПродажах
+
+СГРУППИРОВАТЬ ПО
+	П.Склад.Магазин,
+	НАЧАЛОПЕРИОДА(П.Период, ДЕНЬ),
+	П.Продавец
+;
+
+////////////////////////////////////////////////////////////////////////////////
+// Показатель салона за смену = продажи салона / посетители
+ВЫБРАТЬ
+	ПП.Магазин КАК Магазин,
+	ПП.ДатаСмены КАК ДатаСмены,
+	СУММА(ПП.Продажи) КАК Продажи,
+	МАКСИМУМ(ЕСТЬNULL(Пос.Посетителей, 0)) КАК Посетителей,
+	ВЫБОР
+		КОГДА МАКСИМУМ(ЕСТЬNULL(Пос.Посетителей, 0)) = 0
+				ИЛИ МАКСИМУМ(ЕСТЬNULL(Пос.Посетителей, 0)) &lt; &amp;МинимумПосетителей
+			ТОГДА 0
+		ИНАЧЕ СУММА(ПП.Продажи) / МАКСИМУМ(Пос.Посетителей)
+	КОНЕЦ КАК Показатель
+ПОМЕСТИТЬ ВТ_ПоказателиСалонов
+ИЗ
+	ВТ_ПродажиПродавцов КАК ПП
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ ВТ_ДопМагазины КАК ДМ
+		ПО ПП.Магазин = ДМ.Магазин
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_Посетители КАК Пос
+		ПО ПП.Магазин = Пос.Магазин
+			И ПП.ДатаСмены = Пос.ДатаСмены
+
+СГРУППИРОВАТЬ ПО
+	ПП.Магазин,
+	ПП.ДатаСмены
+;
+
+////////////////////////////////////////////////////////////////////////////////
+// Показатель продавца-консультанта за смену =
+// личные продажи / (посетители / количество продавцов в смену)
+ВЫБРАТЬ
+	См.Сотрудник КАК Сотрудник,
+	См.Магазин КАК Магазин,
+	См.ДатаСмены КАК ДатаСмены,
+	ЕСТЬNULL(ПП.Продажи, 0) КАК Продажи,
+	ЕСТЬNULL(Пос.Посетителей, 0) КАК Посетителей,
+	ЕСТЬNULL(ПвС.ПродавцовВСмене, 0) КАК ПродавцовВСмене,
+	ВЫБОР
+		КОГДА ЕСТЬNULL(Пос.Посетителей, 0) = 0
+				ИЛИ ЕСТЬNULL(Пос.Посетителей, 0) &lt; &amp;МинимумПосетителей
+			ТОГДА 0
+		ИНАЧЕ ЕСТЬNULL(ПП.Продажи, 0) * ЕСТЬNULL(ПвС.ПродавцовВСмене, 0) / Пос.Посетителей
+	КОНЕЦ КАК Показатель
+ПОМЕСТИТЬ ВТ_СменыПродавцов
+ИЗ
+	ВТ_Смены КАК См
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_ПродажиПродавцов КАК ПП
+		ПО См.Сотрудник = ПП.Сотрудник
+			И См.Магазин = ПП.Магазин
+			И См.ДатаСмены = ПП.ДатаСмены
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_Посетители КАК Пос
+		ПО См.Магазин = Пос.Магазин
+			И См.ДатаСмены = Пос.ДатаСмены
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_ПродавцовВСмене КАК ПвС
+		ПО См.Магазин = ПвС.Магазин
+			И См.ДатаСмены = ПвС.ДатаСмены
+ГДЕ
+	См.Роль = &quot;Продавец&quot;
+;
+
+////////////////////////////////////////////////////////////////////////////////
+// Показатель директора за смену = показатель салона в его смену
+ВЫБРАТЬ
+	См.Сотрудник КАК Сотрудник,
+	См.Магазин КАК Магазин,
+	См.ДатаСмены КАК ДатаСмены,
+	ЕСТЬNULL(ПС.Продажи, 0) КАК Продажи,
+	ЕСТЬNULL(Пос.Посетителей, 0) КАК Посетителей,
+	ЕСТЬNULL(ПвС.ПродавцовВСмене, 0) КАК ПродавцовВСмене,
+	ВЫБОР
+		КОГДА ЕСТЬNULL(Пос.Посетителей, 0) &lt; &amp;МинимумПосетителей
+			ТОГДА 0
+		ИНАЧЕ ЕСТЬNULL(ПС.Показатель, 0)
+	КОНЕЦ КАК Показатель
+ПОМЕСТИТЬ ВТ_СменыДиректоров
+ИЗ
+	ВТ_Смены КАК См
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_ПоказателиСалонов КАК ПС
+		ПО См.Магазин = ПС.Магазин
+			И См.ДатаСмены = ПС.ДатаСмены
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_Посетители КАК Пос
+		ПО См.Магазин = Пос.Магазин
+			И См.ДатаСмены = Пос.ДатаСмены
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_ПродавцовВСмене КАК ПвС
+		ПО См.Магазин = ПвС.Магазин
+			И См.ДатаСмены = ПвС.ДатаСмены
+ГДЕ
+	См.Роль = &quot;Директор&quot;
+;
+
+////////////////////////////////////////////////////////////////////////////////
+// Все смены участников (продавцы и директора)
+ВЫБРАТЬ
+	&quot;1. Продавец-консультант&quot; КАК Категория,
+	С.Сотрудник КАК Сотрудник,
+	С.Магазин КАК Магазин,
+	С.ДатаСмены КАК ДатаСмены,
+	С.Продажи КАК Продажи,
+	С.Посетителей КАК Посетителей,
+	С.ПродавцовВСмене КАК ПродавцовВСмене,
+	С.Показатель КАК Показатель
+ПОМЕСТИТЬ ВТ_СменыУчастников
+ИЗ
+	ВТ_СменыПродавцов КАК С
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	&quot;2. Директор салона&quot;,
+	С.Сотрудник,
+	С.Магазин,
+	С.ДатаСмены,
+	С.Продажи,
+	С.Посетителей,
+	С.ПродавцовВСмене,
+	С.Показатель
+ИЗ
+	ВТ_СменыДиректоров КАК С
+;
+
+////////////////////////////////////////////////////////////////////////////////
+// Лучшая смена участника: максимальный показатель за время соревнования
+ВЫБРАТЬ
+	С.Категория КАК Категория,
+	С.Сотрудник КАК Сотрудник,
+	МАКСИМУМ(С.Показатель) КАК Показатель
+ПОМЕСТИТЬ ВТ_Максимумы
+ИЗ
+	ВТ_СменыУчастников КАК С
+
+СГРУППИРОВАТЬ ПО
+	С.Категория,
+	С.Сотрудник
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	Мк.Категория КАК Категория,
+	Мк.Сотрудник КАК Сотрудник,
+	Мк.Показатель КАК Показатель,
+	МАКСИМУМ(С.ДатаСмены) КАК ДатаСмены
+ПОМЕСТИТЬ ВТ_ЛучшиеДаты
+ИЗ
+	ВТ_Максимумы КАК Мк
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ ВТ_СменыУчастников КАК С
+		ПО Мк.Категория = С.Категория
+			И Мк.Сотрудник = С.Сотрудник
+			И Мк.Показатель = С.Показатель
+
+СГРУППИРОВАТЬ ПО
+	Мк.Категория,
+	Мк.Сотрудник,
+	Мк.Показатель
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ЛД.Категория КАК Категория,
+	ЛД.Сотрудник КАК Сотрудник,
+	МАКСИМУМ(С.Магазин) КАК Магазин,
+	ЛД.ДатаСмены КАК ДатаСмены,
+	МАКСИМУМ(С.Продажи) КАК Продажи,
+	МАКСИМУМ(С.Посетителей) КАК Посетителей,
+	МАКСИМУМ(С.ПродавцовВСмене) КАК ПродавцовВСмене,
+	ЛД.Показатель КАК Показатель
+ПОМЕСТИТЬ ВТ_ЛучшиеСмены
+ИЗ
+	ВТ_ЛучшиеДаты КАК ЛД
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ ВТ_СменыУчастников КАК С
+		ПО ЛД.Категория = С.Категория
+			И ЛД.Сотрудник = С.Сотрудник
+			И ЛД.ДатаСмены = С.ДатаСмены
+			И ЛД.Показатель = С.Показатель
+
+СГРУППИРОВАТЬ ПО
+	ЛД.Категория,
+	ЛД.Сотрудник,
+	ЛД.ДатаСмены,
+	ЛД.Показатель
+;
+
+////////////////////////////////////////////////////////////////////////////////
+// Территориальный директор: (сумма показателей всех салонов куста / количество салонов) / количество дней
+ВЫБРАТЬ
+	К.Куст КАК Куст,
+	СУММА(ПС.Продажи) КАК Продажи,
+	СУММА(ПС.Посетителей) КАК Посетителей,
+	КОЛИЧЕСТВО(РАЗЛИЧНЫЕ ПС.Магазин) КАК Салонов,
+	СУММА(ПС.Показатель) / КОЛИЧЕСТВО(РАЗЛИЧНЫЕ ПС.Магазин) / (РАЗНОСТЬДАТ(&amp;ДатаНачала, &amp;ДатаОкончания, ДЕНЬ) + 1) КАК Показатель
+ПОМЕСТИТЬ ВТ_Территории
+ИЗ
+	ВТ_ПоказателиСалонов КАК ПС
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ ВТ_Кусты КАК К
+		ПО ПС.Магазин = К.Магазин
+
+СГРУППИРОВАТЬ ПО
+	К.Куст
+;
+
+////////////////////////////////////////////////////////////////////////////////
+// Участники для рейтинга
+ВЫБРАТЬ
+	ЛС.Категория КАК Категория,
+	ЕСТЬNULL(К.Куст.Наименование, &quot;&lt;магазин не входит в куст&gt;&quot;) КАК ГруппаРейтинга,
+	ЕСТЬNULL(К.Куст.Наименование, &quot;&lt;магазин не входит в куст&gt;&quot;) КАК Куст,
+	ПРЕДСТАВЛЕНИЕ(ЛС.Сотрудник) КАК Участник,
+	ЛС.Сотрудник.Должность КАК Должность,
+	ПРЕДСТАВЛЕНИЕ(ЛС.Магазин) КАК Магазин,
+	ЛС.ДатаСмены КАК ДатаСмены,
+	ЛС.Продажи КАК Продажи,
+	ЛС.Посетителей КАК Посетителей,
+	ЛС.ПродавцовВСмене КАК ПродавцовВСмене,
+	NULL КАК Салонов,
+	ЛС.Показатель КАК Показатель
+ПОМЕСТИТЬ ВТ_Участники
+ИЗ
+	ВТ_ЛучшиеСмены КАК ЛС
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_Кусты КАК К
+		ПО ЛС.Магазин = К.Магазин
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	&quot;3. Территориальный директор&quot;,
+	&quot;Розничная сеть&quot;,
+	Т.Куст.Наименование,
+	Т.Куст.Наименование,
+	&quot;&quot;,
+	&quot;&quot;,
+	NULL,
+	Т.Продажи,
+	Т.Посетителей,
+	NULL,
+	Т.Салонов,
+	Т.Показатель
+ИЗ
+	ВТ_Территории КАК Т
+;
+
+////////////////////////////////////////////////////////////////////////////////
+// Место = 1 + количество участников той же категории и группы рейтинга с бОльшим показателем
+ВЫБРАТЬ
+	У.Категория КАК Категория,
+	У.ГруппаРейтинга КАК ГруппаРейтинга,
+	У.Куст КАК Куст,
+	У.Участник КАК Участник,
+	У.Должность КАК Должность,
+	У.Магазин КАК Магазин,
+	У.ДатаСмены КАК ДатаСмены,
+	У.Продажи КАК Продажи,
+	У.Посетителей КАК Посетителей,
+	У.ПродавцовВСмене КАК ПродавцовВСмене,
+	У.Салонов КАК Салонов,
+	У.Показатель КАК Показатель,
+	1 + КОЛИЧЕСТВО(Д.Показатель) КАК Место
+ПОМЕСТИТЬ ВТ_Места
+ИЗ
+	ВТ_Участники КАК У
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_Участники КАК Д
+		ПО У.Категория = Д.Категория
+			И У.ГруппаРейтинга = Д.ГруппаРейтинга
+			И Д.Показатель &gt; У.Показатель
+
+СГРУППИРОВАТЬ ПО
+	У.Категория,
+	У.ГруппаРейтинга,
+	У.Куст,
+	У.Участник,
+	У.Должность,
+	У.Магазин,
+	У.ДатаСмены,
+	У.Продажи,
+	У.Посетителей,
+	У.ПродавцовВСмене,
+	У.Салонов,
+	У.Показатель
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	Р.Категория КАК Категория,
+	Р.ГруппаРейтинга КАК ГруппаРейтинга,
+	Р.Куст КАК Куст,
+	Р.Участник КАК Участник,
+	Р.Должность КАК Должность,
+	Р.Магазин КАК Магазин,
+	Р.ДатаСмены КАК ДатаСмены,
+	Р.Продажи КАК Продажи,
+	Р.Посетителей КАК Посетителей,
+	Р.ПродавцовВСмене КАК ПродавцовВСмене,
+	Р.Салонов КАК Салонов,
+	Р.Показатель КАК Показатель,
+	Р.Место КАК Место,
+	ВЫБОР
+		КОГДА Р.Показатель &lt;= 0
+				ИЛИ Р.ГруппаРейтинга = &quot;&lt;магазин не входит в куст&gt;&quot;
+			ТОГДА 0
+		КОГДА Р.Категория = &quot;1. Продавец-консультант&quot;
+				И Р.Место = 1
+			ТОГДА 3000
+		КОГДА Р.Категория = &quot;1. Продавец-консультант&quot;
+				И Р.Место = 2
+			ТОГДА 2000
+		КОГДА Р.Категория = &quot;1. Продавец-консультант&quot;
+				И Р.Место = 3
+			ТОГДА 1000
+		КОГДА Р.Категория = &quot;2. Директор салона&quot;
+				И Р.Место = 1
+			ТОГДА 3000
+		КОГДА Р.Категория = &quot;3. Территориальный директор&quot;
+				И Р.Место = 1
+			ТОГДА 5000
+		ИНАЧЕ 0
+	КОНЕЦ КАК Премия
+ИЗ
+	ВТ_Места КАК Р
+</query>
+	</dataSet>
+	<totalField>
+		<dataPath>Премия</dataPath>
+		<expression>Сумма(Премия)</expression>
+	</totalField>
+	<parameter>
+		<name>ПериодСоревнования</name>
+		<title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Период соревнования</v8:content></v8:item></title>
+		<valueType><v8:Type>v8:StandardPeriod</v8:Type></valueType>
+		<value xsi:type="v8:StandardPeriod"><v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant><v8:startDate>2026-11-27T00:00:00</v8:startDate><v8:endDate>2026-11-29T23:59:59</v8:endDate></value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<parameter>
+		<name>ДатаНачала</name>
+		<title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Дата начала</v8:content></v8:item></title>
+		<valueType><v8:Type>xs:dateTime</v8:Type><v8:DateQualifiers><v8:DateFractions>DateTime</v8:DateFractions></v8:DateQualifiers></valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>НачалоПериода(&amp;ПериодСоревнования.ДатаНачала, "День")</expression>
+	</parameter>
+	<parameter>
+		<name>ДатаОкончания</name>
+		<title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Дата окончания</v8:content></v8:item></title>
+		<valueType><v8:Type>xs:dateTime</v8:Type><v8:DateQualifiers><v8:DateFractions>DateTime</v8:DateFractions></v8:DateQualifiers></valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>КонецПериода(&amp;ПериодСоревнования.ДатаОкончания, "День")</expression>
+	</parameter>
+	<parameter>
+		<name>МинимумПосетителей</name>
+		<title xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Минимум посетителей за смену (смены с меньшим числом не участвуют)</v8:content></v8:item></title>
+		<valueType><v8:Type>xs:decimal</v8:Type><v8:NumberQualifiers><v8:Digits>10</v8:Digits><v8:FractionDigits>0</v8:FractionDigits><v8:AllowedSign>Nonnegative</v8:AllowedSign></v8:NumberQualifiers></valueType>
+		<value xsi:type="xs:decimal">10</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType"><v8:item><v8:lang>ru</v8:lang><v8:content>Соревнование: сумма продаж на одного посетителя</v8:content></v8:item></dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection><dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Премия</dcsset:field></dcsset:item></dcsset:selection>
+			<dcsset:filter>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">Куст</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:right xsi:type="xs:string"></dcsset:right>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">Премия</dcsset:left>
+					<dcsset:comparisonType>Greater</dcsset:comparisonType>
+					<dcsset:right xsi:type="xs:decimal">0</dcsset:right>
+				</dcsset:item>
+			</dcsset:filter>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ПериодСоревнования</dcscor:parameter>
+					<dcscor:value xsi:type="v8:StandardPeriod"><v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant><v8:startDate>2026-11-27T00:00:00</v8:startDate><v8:endDate>2026-11-29T23:59:59</v8:endDate></dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>МинимумПосетителей</dcscor:parameter>
+					<dcscor:value xsi:type="xs:decimal">10</dcscor:value>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Заголовок</dcscor:parameter>
+					<dcscor:value xsi:type="xs:string">Соревнование: сумма продаж на одного посетителя</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ВыводитьОтбор</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionTextOutputType">DontOutput</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems><dcsset:item xsi:type="dcsset:GroupItemField"><dcsset:field>Категория</dcsset:field><dcsset:groupType>Items</dcsset:groupType><dcsset:periodAdditionType>None</dcsset:periodAdditionType><dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin><dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd></dcsset:item></dcsset:groupItems>
+				<dcsset:order><dcsset:item xsi:type="dcsset:OrderItemField"><dcsset:field>Категория</dcsset:field><dcsset:orderType>Asc</dcsset:orderType></dcsset:item></dcsset:order>
+				<dcsset:selection><dcsset:item xsi:type="dcsset:SelectedItemAuto"/></dcsset:selection>
+				<dcsset:item xsi:type="dcsset:StructureItemGroup">
+					<dcsset:groupItems><dcsset:item xsi:type="dcsset:GroupItemField"><dcsset:field>ГруппаРейтинга</dcsset:field><dcsset:groupType>Items</dcsset:groupType><dcsset:periodAdditionType>None</dcsset:periodAdditionType><dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin><dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd></dcsset:item></dcsset:groupItems>
+					<dcsset:order><dcsset:item xsi:type="dcsset:OrderItemField"><dcsset:field>ГруппаРейтинга</dcsset:field><dcsset:orderType>Asc</dcsset:orderType></dcsset:item></dcsset:order>
+					<dcsset:selection><dcsset:item xsi:type="dcsset:SelectedItemAuto"/></dcsset:selection>
+					<dcsset:item xsi:type="dcsset:StructureItemGroup">
+						<dcsset:order><dcsset:item xsi:type="dcsset:OrderItemField"><dcsset:field>Место</dcsset:field><dcsset:orderType>Asc</dcsset:orderType></dcsset:item><dcsset:item xsi:type="dcsset:OrderItemField"><dcsset:field>Участник</dcsset:field><dcsset:orderType>Asc</dcsset:orderType></dcsset:item></dcsset:order>
+						<dcsset:selection><dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Куст</dcsset:field></dcsset:item><dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Участник</dcsset:field></dcsset:item><dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Должность</dcsset:field></dcsset:item><dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Магазин</dcsset:field></dcsset:item><dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>ДатаСмены</dcsset:field></dcsset:item><dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Продажи</dcsset:field></dcsset:item><dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Посетителей</dcsset:field></dcsset:item><dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>ПродавцовВСмене</dcsset:field></dcsset:item><dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Салонов</dcsset:field></dcsset:item><dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Показатель</dcsset:field></dcsset:item><dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Место</dcsset:field></dcsset:item><dcsset:item xsi:type="dcsset:SelectedItemField"><dcsset:field>Премия</dcsset:field></dcsset:item></dcsset:selection>
+					</dcsset:item>
+				</dcsset:item>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

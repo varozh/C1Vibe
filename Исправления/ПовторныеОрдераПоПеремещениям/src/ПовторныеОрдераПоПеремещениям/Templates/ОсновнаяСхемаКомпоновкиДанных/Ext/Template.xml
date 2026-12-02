@@ -1,0 +1,462 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Перемещение</dataPath>
+			<field>Перемещение</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Перемещение</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаПеремещения</dataPath>
+			<field>ДатаПеремещения</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата перемещения</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВидОрдера</dataPath>
+			<field>ВидОрдера</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид ордера</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Ордер</dataPath>
+			<field>Ордер</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ордер</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаОрдера</dataPath>
+			<field>ДатаОрдера</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата ордера</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Проведен</dataPath>
+			<field>Проведен</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Проведен</v8:content>
+				</v8:item>
+			</title>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Формат</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>БЛ=Нет; БИ=Да</v8:content>
+						</v8:item>
+					</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Ответственный</dataPath>
+			<field>Ответственный</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ответственный</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Склад</dataPath>
+			<field>Склад</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Склад ордера</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Магазин</dataPath>
+			<field>Магазин</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Магазин</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОрдеровПоПеремещению</dataPath>
+			<field>ОрдеровПоПеремещению</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ордеров по перемещению</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоВОрдере</dataPath>
+			<field>КоличествоВОрдере</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество в ордере</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоВПеремещении</dataPath>
+			<field>КоличествоВПеремещении</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество в перемещении</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	"Приходный" КАК ВидОрдера,
+	О.Ссылка КАК Ордер,
+	ВЫРАЗИТЬ(О.ДокументОснование КАК Документ.ПеремещениеТоваров) КАК Перемещение,
+	О.Склад КАК Склад,
+	О.Склад.Магазин КАК Магазин
+ПОМЕСТИТЬ ВТ_Ордера
+ИЗ
+	Документ.ПриходныйОрдерНаТовары КАК О
+ГДЕ
+	О.ДокументОснование ССЫЛКА Документ.ПеремещениеТоваров
+	И НЕ О.ПометкаУдаления
+	И ВЫРАЗИТЬ(О.ДокументОснование КАК Документ.ПеремещениеТоваров).Дата &gt;= &amp;ДатаНачала
+	И (&amp;ДатаОкончания = ДАТАВРЕМЯ(1, 1, 1)
+			ИЛИ ВЫРАЗИТЬ(О.ДокументОснование КАК Документ.ПеремещениеТоваров).Дата &lt;= &amp;ДатаОкончания)
+	И НЕ О.Склад.Магазин.ЭтоГруппа
+	И НЕ О.Склад.Магазин.ПометкаУдаления
+	И (О.Склад.Магазин.Код = "ЦБР000144"
+			ИЛИ (О.Склад.Магазин.Наименование ПОДОБНО "%Business Line%"
+				ИЛИ О.Склад.Магазин.Наименование ПОДОБНО "%BL%"
+				ИЛИ О.Склад.Магазин.Наименование ПОДОБНО "%БЛ%")
+				И НЕ О.Склад.Магазин.Наименование ПОДОБНО "%SoLi%"
+				И НЕ О.Склад.Магазин.Наименование ПОДОБНО "%Gesolin%")
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	"Расходный",
+	О.Ссылка,
+	ВЫРАЗИТЬ(О.ДокументОснование КАК Документ.ПеремещениеТоваров),
+	О.Склад,
+	О.Склад.Магазин
+ИЗ
+	Документ.РасходныйОрдерНаТовары КАК О
+ГДЕ
+	О.ДокументОснование ССЫЛКА Документ.ПеремещениеТоваров
+	И НЕ О.ПометкаУдаления
+	И ВЫРАЗИТЬ(О.ДокументОснование КАК Документ.ПеремещениеТоваров).Дата &gt;= &amp;ДатаНачала
+	И (&amp;ДатаОкончания = ДАТАВРЕМЯ(1, 1, 1)
+			ИЛИ ВЫРАЗИТЬ(О.ДокументОснование КАК Документ.ПеремещениеТоваров).Дата &lt;= &amp;ДатаОкончания)
+	И НЕ О.Склад.Магазин.ЭтоГруппа
+	И НЕ О.Склад.Магазин.ПометкаУдаления
+	И (О.Склад.Магазин.Код = "ЦБР000144"
+			ИЛИ (О.Склад.Магазин.Наименование ПОДОБНО "%Business Line%"
+				ИЛИ О.Склад.Магазин.Наименование ПОДОБНО "%BL%"
+				ИЛИ О.Склад.Магазин.Наименование ПОДОБНО "%БЛ%")
+				И НЕ О.Склад.Магазин.Наименование ПОДОБНО "%SoLi%"
+				И НЕ О.Склад.Магазин.Наименование ПОДОБНО "%Gesolin%")
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_Ордера.ВидОрдера КАК ВидОрдера,
+	ВТ_Ордера.Перемещение КАК Перемещение,
+	КОЛИЧЕСТВО(ВТ_Ордера.Ордер) КАК ОрдеровПоПеремещению
+ПОМЕСТИТЬ ВТ_Дубли
+ИЗ
+	ВТ_Ордера КАК ВТ_Ордера
+СГРУППИРОВАТЬ ПО
+	ВТ_Ордера.ВидОрдера,
+	ВТ_Ордера.Перемещение
+ИМЕЮЩИЕ
+	КОЛИЧЕСТВО(ВТ_Ордера.Ордер) &gt; 1
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	Т.Ссылка КАК Ордер,
+	СУММА(Т.Количество * Т.Коэффициент) КАК Количество
+ПОМЕСТИТЬ ВТ_КолОрдеров
+ИЗ
+	Документ.ПриходныйОрдерНаТовары.Товары КАК Т
+ГДЕ
+	Т.Ссылка В
+			(ВЫБРАТЬ
+				ВТ_Ордера.Ордер
+			ИЗ
+				ВТ_Ордера КАК ВТ_Ордера)
+СГРУППИРОВАТЬ ПО
+	Т.Ссылка
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	Т.Ссылка,
+	СУММА(Т.Количество * Т.Коэффициент)
+ИЗ
+	Документ.РасходныйОрдерНаТовары.Товары КАК Т
+ГДЕ
+	Т.Ссылка В
+			(ВЫБРАТЬ
+				ВТ_Ордера.Ордер
+			ИЗ
+				ВТ_Ордера КАК ВТ_Ордера)
+СГРУППИРОВАТЬ ПО
+	Т.Ссылка
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	Т.Ссылка КАК Перемещение,
+	СУММА(Т.Количество * Т.Коэффициент) КАК Количество
+ПОМЕСТИТЬ ВТ_КолПеремещений
+ИЗ
+	Документ.ПеремещениеТоваров.Товары КАК Т
+ГДЕ
+	Т.Ссылка В
+			(ВЫБРАТЬ
+				ВТ_Дубли.Перемещение
+			ИЗ
+				ВТ_Дубли КАК ВТ_Дубли)
+СГРУППИРОВАТЬ ПО
+	Т.Ссылка
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_Ордера.Перемещение КАК Перемещение,
+	ВТ_Ордера.Перемещение.Дата КАК ДатаПеремещения,
+	ВТ_Ордера.ВидОрдера КАК ВидОрдера,
+	ВТ_Ордера.Ордер КАК Ордер,
+	ВТ_Ордера.Ордер.Дата КАК ДатаОрдера,
+	ВТ_Ордера.Ордер.Проведен КАК Проведен,
+	ВТ_Ордера.Ордер.Ответственный КАК Ответственный,
+	ВТ_Ордера.Склад КАК Склад,
+	ВТ_Ордера.Магазин КАК Магазин,
+	ВТ_Дубли.ОрдеровПоПеремещению КАК ОрдеровПоПеремещению,
+	ЕСТЬNULL(ВТ_КолОрдеров.Количество, 0) КАК КоличествоВОрдере,
+	ЕСТЬNULL(ВТ_КолПеремещений.Количество, 0) КАК КоличествоВПеремещении
+ИЗ
+	ВТ_Ордера КАК ВТ_Ордера
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ ВТ_Дубли КАК ВТ_Дубли
+		ПО ВТ_Ордера.ВидОрдера = ВТ_Дубли.ВидОрдера
+			И ВТ_Ордера.Перемещение = ВТ_Дубли.Перемещение
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_КолОрдеров КАК ВТ_КолОрдеров
+		ПО ВТ_Ордера.Ордер = ВТ_КолОрдеров.Ордер
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_КолПеремещений КАК ВТ_КолПеремещений
+		ПО ВТ_Ордера.Перемещение = ВТ_КолПеремещений.Перемещение</query>
+	</dataSet>
+	<totalField>
+		<dataPath>КоличествоВОрдере</dataPath>
+		<expression>Сумма(КоличествоВОрдере)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>КоличествоВПеремещении</dataPath>
+		<expression>Максимум(КоличествоВПеремещении)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ОрдеровПоПеремещению</dataPath>
+		<expression>Максимум(ОрдеровПоПеремещению)</expression>
+	</totalField>
+	<parameter>
+		<name>Период</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Период (по дате перемещения)</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>v8:StandardPeriod</v8:Type>
+		</valueType>
+		<value xsi:type="v8:StandardPeriod">
+			<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+			<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+			<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+		</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<parameter>
+		<name>ДатаНачала</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Дата начала</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>&amp;Период.ДатаНачала</expression>
+	</parameter>
+	<parameter>
+		<name>ДатаОкончания</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Дата окончания</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>&amp;Период.ДатаОкончания</expression>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Перемещения с повторными ордерами</v8:content>
+			</v8:item>
+		</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Ордер</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Проведен</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Ответственный</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Склад</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ОрдеровПоПеремещению</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КоличествоВПеремещении</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КоличествоВОрдере</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:filter>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">ВидОрдера</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:right xsi:type="xs:string">Приходный</dcsset:right>
+					<dcsset:userSettingID>e51e9e62-b928-4e96-8697-780d4c6d0e54</dcsset:userSettingID>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">Магазин</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>8c103d30-0964-4826-8e04-726f31aa644d</dcsset:userSettingID>
+				</dcsset:item>
+			</dcsset:filter>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Период</dcscor:parameter>
+					<dcscor:value xsi:type="v8:StandardPeriod">
+						<v8:variant xsi:type="v8:StandardPeriodVariant">ThisYear</v8:variant>
+					</dcscor:value>
+					<dcsset:userSettingID>e52a33d2-7095-4073-babd-dc3a6686b27c</dcsset:userSettingID>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Заголовок</dcscor:parameter>
+					<dcscor:value xsi:type="xs:string">Перемещения с повторными ордерами на товары</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>Перемещение</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>ВидОрдера</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+				</dcsset:groupItems>
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemField">
+						<dcsset:field>Перемещение.Дата</dcsset:field>
+						<dcsset:orderType>Desc</dcsset:orderType>
+					</dcsset:item>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>Перемещение</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ВидОрдера</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ОрдеровПоПеремещению</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>КоличествоВПеремещении</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>КоличествоВОрдере</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:item xsi:type="dcsset:StructureItemGroup">
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemField">
+							<dcsset:field>ДатаОрдера</dcsset:field>
+							<dcsset:orderType>Asc</dcsset:orderType>
+						</dcsset:item>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+					</dcsset:selection>
+				</dcsset:item>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

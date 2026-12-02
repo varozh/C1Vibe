@@ -1,0 +1,935 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>выпуск</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Номенклатура</dataPath>
+			<field>Номенклатура</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ХарактеристикаНоменклатуры</dataPath>
+			<field>ХарактеристикаНоменклатуры</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПродОптКол</dataPath>
+			<field>ПродОптКол</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Прод опт кол</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПродОптСум</dataPath>
+			<field>ПродОптСум</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Прод опт сум</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПродРознКол</dataPath>
+			<field>ПродРознКол</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Прод розн кол</v8:content>
+				</v8:item>
+			</title>
+			<useRestriction>
+				<group>true</group>
+			</useRestriction>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПродРознСум</dataPath>
+			<field>ПродРознСум</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Прод розн сум</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДокументПродажи</dataPath>
+			<field>ДокументПродажи</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЗаказПокупателя</dataPath>
+			<field>ЗаказПокупателя</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДоговорКонтрагента</dataPath>
+			<field>ДоговорКонтрагента</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Подразделение</dataPath>
+			<field>Подразделение</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Контрагент</dataPath>
+			<field>Контрагент</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Организация</dataPath>
+			<field>Организация</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Проект</dataPath>
+			<field>Проект</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СсМат</dataPath>
+			<field>СсМат</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сс мат</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЦенаОпт</dataPath>
+			<field>ЦенаОпт</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Цена опт</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВыпОпту</dataPath>
+			<field>ВыпОпту</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вып опту</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПервоеПоступлениеОпт</dataPath>
+			<field>ПервоеПоступлениеОпт</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Первое поступление опт</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:periodNumber>2</dcscom:periodNumber>
+				<dcscom:periodType>Main</dcscom:periodType>
+			</role>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Формат</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ДФ=dd.MM.yyyy</v8:content>
+						</v8:item>
+					</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВыпРозн</dataPath>
+			<field>ВыпРозн</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вып розн</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПервоеПоступлениеРозн</dataPath>
+			<field>ПервоеПоступлениеРозн</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Первое поступление розн</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:periodNumber>1</dcscom:periodNumber>
+				<dcscom:periodType>Main</dcscom:periodType>
+			</role>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Формат</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ДФ=dd.MM.yyyy</v8:content>
+						</v8:item>
+					</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЦенаРозн</dataPath>
+			<field>ЦенаРозн</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Цена розн.</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	ВыпускПродукции.Номенклатура,
+	ВыпускПродукции.ХарактеристикаНоменклатуры,
+	СУММА(ЕСТЬNULL(ВыпускПродукции.КоличествоОпту, 0)) КАК ВыпОпту,
+	СУММА(ЕСТЬNULL(ВыпускПродукции.КоличествоРознице, 0)) КАК ВыпРозн,
+	МАКСИМУМ(ЕСТЬNULL(ВыпускПродукции.Себестоимость, 0)) КАК СсМат,
+	МАКСИМУМ(ВыпускПродукции.Регистратор.Опт) КАК ЦенаОпт
+ПОМЕСТИТЬ вт_выпуск
+ИЗ
+	РегистрНакопления.ВыпускПродукции КАК ВыпускПродукции
+
+СГРУППИРОВАТЬ ПО
+	ВыпускПродукции.Номенклатура,
+	ВыпускПродукции.ХарактеристикаНоменклатуры
+
+ИНДЕКСИРОВАТЬ ПО
+	Номенклатура,
+	ХарактеристикаНоменклатуры
+;
+
+////////////////////////////////////////////////////////////////////////////////
+// Ускорение: отбор по выпущенной продукции — соединением с индексированной вт_выпуск,
+// а не условием «(Номенклатура, Характеристика) В (...)» внутри виртуальной таблицы.
+ВЫБРАТЬ
+	ПродажиОбороты.Номенклатура,
+	ПродажиОбороты.ХарактеристикаНоменклатуры,
+	СУММА(ПродажиОбороты.КоличествоОборот) КАК ПродОптКол,
+	СУММА(ПродажиОбороты.СтоимостьОборот) КАК ПродОптСум,
+	СУММА(0) КАК ПродРознКол,
+	СУММА(0) КАК ПродРознСум
+ПОМЕСТИТЬ вт_продажи
+ИЗ
+	РегистрНакопления.Продажи.Обороты(
+			&amp;НачалоПериода,
+			&amp;КонецПериода,
+			,
+			Организация В (&amp;Организация)
+				И Контрагент &lt;&gt; &amp;ЛанковаНВ
+				И Контрагент В ИЕРАРХИИ (&amp;ОптовыеПокупатели)) КАК ПродажиОбороты
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ вт_выпуск КАК вт_выпуск
+		ПО ПродажиОбороты.Номенклатура = вт_выпуск.Номенклатура
+			И ПродажиОбороты.ХарактеристикаНоменклатуры = вт_выпуск.ХарактеристикаНоменклатуры
+
+СГРУППИРОВАТЬ ПО
+	ПродажиОбороты.Номенклатура,
+	ПродажиОбороты.ХарактеристикаНоменклатуры
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	ПродажиОбороты.Номенклатура,
+	ПродажиОбороты.ХарактеристикаНоменклатуры,
+	СУММА(0),
+	СУММА(0),
+	СУММА(ПродажиОбороты.КоличествоОборот),
+	СУММА(ПродажиОбороты.СтоимостьОборот)
+ИЗ
+	РегистрНакопления.Продажи.Обороты(
+			&amp;НачалоПериода,
+			&amp;КонецПериода,
+			,
+			Контрагент = &amp;Пустой) КАК ПродажиОбороты
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ вт_выпуск КАК вт_выпуск
+		ПО ПродажиОбороты.Номенклатура = вт_выпуск.Номенклатура
+			И ПродажиОбороты.ХарактеристикаНоменклатуры = вт_выпуск.ХарактеристикаНоменклатуры
+
+СГРУППИРОВАТЬ ПО
+	ПродажиОбороты.Номенклатура,
+	ПродажиОбороты.ХарактеристикаНоменклатуры
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	вт_продажи.Номенклатура,
+	вт_продажи.ХарактеристикаНоменклатуры,
+	СУММА(вт_продажи.ПродОптКол) КАК ПродОптКол,
+	СУММА(вт_продажи.ПродОптСум) КАК ПродОптСум,
+	СУММА(вт_продажи.ПродРознКол) КАК ПродРознКол,
+	СУММА(вт_продажи.ПродРознСум) КАК ПродРознСум
+ПОМЕСТИТЬ вт_продажиИтог
+ИЗ
+	вт_продажи КАК вт_продажи
+
+СГРУППИРОВАТЬ ПО
+	вт_продажи.Номенклатура,
+	вт_продажи.ХарактеристикаНоменклатуры
+
+ИНДЕКСИРОВАТЬ ПО
+	Номенклатура,
+	ХарактеристикаНоменклатуры
+;
+
+////////////////////////////////////////////////////////////////////////////////
+// Ускорение: склады отбираются заранее, без разыменования Склад.ВидСклада по каждой записи регистра
+ВЫБРАТЬ
+	Склады.Ссылка
+ПОМЕСТИТЬ вт_РозничныеСклады
+ИЗ
+	Справочник.Склады КАК Склады
+ГДЕ
+	Склады.ВидСклада = &amp;РозничныйВидСклада
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ТоварыНаСкладах.Номенклатура,
+	ТоварыНаСкладах.ХарактеристикаНоменклатуры,
+	МИНИМУМ(ТоварыНаСкладах.Период) КАК ДатаПервогоПоступленияОпт,
+	NULL КАК ДатаПервогоПоступленияРозн
+ПОМЕСТИТЬ вт_ПервыеПоступления
+ИЗ
+	РегистрНакопления.ТоварыНаСкладах КАК ТоварыНаСкладах
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ вт_выпуск КАК вт_выпуск
+		ПО ТоварыНаСкладах.Номенклатура = вт_выпуск.Номенклатура
+			И ТоварыНаСкладах.ХарактеристикаНоменклатуры = вт_выпуск.ХарактеристикаНоменклатуры
+ГДЕ
+	ТоварыНаСкладах.Склад = &amp;ОптовыйСклад
+
+СГРУППИРОВАТЬ ПО
+	ТоварыНаСкладах.Номенклатура,
+	ТоварыНаСкладах.ХарактеристикаНоменклатуры
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	ТоварыВРознице.Номенклатура,
+	ТоварыВРознице.ХарактеристикаНоменклатуры,
+	NULL,
+	МИНИМУМ(ТоварыВРознице.Период)
+ИЗ
+	РегистрНакопления.ТоварыВРознице КАК ТоварыВРознице
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ вт_выпуск КАК вт_выпуск
+		ПО ТоварыВРознице.Номенклатура = вт_выпуск.Номенклатура
+			И ТоварыВРознице.ХарактеристикаНоменклатуры = вт_выпуск.ХарактеристикаНоменклатуры
+ГДЕ
+	ТоварыВРознице.Склад В
+			(ВЫБРАТЬ
+				вт_РозничныеСклады.Ссылка
+			ИЗ
+				вт_РозничныеСклады КАК вт_РозничныеСклады)
+
+СГРУППИРОВАТЬ ПО
+	ТоварыВРознице.Номенклатура,
+	ТоварыВРознице.ХарактеристикаНоменклатуры
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	вт_ПервыеПоступления.Номенклатура,
+	вт_ПервыеПоступления.ХарактеристикаНоменклатуры,
+	МИНИМУМ(вт_ПервыеПоступления.ДатаПервогоПоступленияОпт) КАК ДатаПервогоПоступленияОпт,
+	МИНИМУМ(вт_ПервыеПоступления.ДатаПервогоПоступленияРозн) КАК ДатаПервогоПоступленияРозн
+ПОМЕСТИТЬ вт_Поступления
+ИЗ
+	вт_ПервыеПоступления КАК вт_ПервыеПоступления
+
+СГРУППИРОВАТЬ ПО
+	вт_ПервыеПоступления.Номенклатура,
+	вт_ПервыеПоступления.ХарактеристикаНоменклатуры
+
+ИНДЕКСИРОВАТЬ ПО
+	Номенклатура,
+	ХарактеристикаНоменклатуры
+;
+
+////////////////////////////////////////////////////////////////////////////////
+// Доработка: розничная цена — тип цен «Розничная БЛ базовая» на дату &amp;Период — скрытый параметр,
+// вычисляется из «Даты розничной цены» (не задана — текущая цена). Период продаж — параметр «ПериодПродаж».
+ВЫБРАТЬ
+	Цены.Номенклатура,
+	Цены.ХарактеристикаНоменклатуры,
+	МАКСИМУМ(Цены.Цена) КАК Цена
+ПОМЕСТИТЬ вт_ЦеныРозн
+ИЗ
+	РегистрСведений.ЦеныНоменклатуры.СрезПоследних(
+			&amp;Период,
+			ТипЦен В
+					(ВЫБРАТЬ
+						ТипыЦен.Ссылка
+					ИЗ
+						Справочник.ТипыЦенНоменклатуры КАК ТипыЦен
+					ГДЕ
+						ТипыЦен.Наименование = &quot;Розничная БЛ базовая&quot;
+						И НЕ ТипыЦен.ПометкаУдаления)
+				И Номенклатура В
+					(ВЫБРАТЬ РАЗЛИЧНЫЕ
+						вт_выпуск.Номенклатура
+					ИЗ
+						вт_выпуск КАК вт_выпуск)) КАК Цены
+
+СГРУППИРОВАТЬ ПО
+	Цены.Номенклатура,
+	Цены.ХарактеристикаНоменклатуры
+
+ИНДЕКСИРОВАТЬ ПО
+	Номенклатура,
+	ХарактеристикаНоменклатуры
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	вт_выпуск.Номенклатура,
+	вт_выпуск.ХарактеристикаНоменклатуры,
+	МАКСИМУМ(вт_выпуск.СсМат) КАК СсМат,
+	МАКСИМУМ(вт_выпуск.ЦенаОпт) КАК ЦенаОпт,
+	МАКСИМУМ(ЕСТЬNULL(ЦенаПоХарактеристике.Цена, ЕСТЬNULL(ЦенаПоНоменклатуре.Цена, 0))) КАК ЦенаРозн,
+	СУММА(вт_выпуск.ВыпОпту) КАК ВыпОпту,
+	МИНИМУМ(ЕСТЬNULL(вт_Поступления.ДатаПервогоПоступленияОпт, ДАТАВРЕМЯ(1, 1, 1))) КАК ПервоеПоступлениеОпт,
+	СУММА(ЕСТЬNULL(вт_продажиИтог.ПродОптКол, 0)) КАК ПродОптКол,
+	СУММА(ЕСТЬNULL(вт_продажиИтог.ПродОптСум, 0)) КАК ПродОптСум,
+	СУММА(вт_выпуск.ВыпРозн) КАК ВыпРозн,
+	МИНИМУМ(ЕСТЬNULL(вт_Поступления.ДатаПервогоПоступленияРозн, ДАТАВРЕМЯ(1, 1, 1))) КАК ПервоеПоступлениеРозн,
+	СУММА(ЕСТЬNULL(вт_продажиИтог.ПродРознКол, 0)) КАК ПродРознКол,
+	СУММА(ЕСТЬNULL(вт_продажиИтог.ПродРознСум, 0)) КАК ПродРознСум
+ИЗ
+	вт_выпуск КАК вт_выпуск
+		ЛЕВОЕ СОЕДИНЕНИЕ вт_продажиИтог КАК вт_продажиИтог
+		ПО вт_выпуск.Номенклатура = вт_продажиИтог.Номенклатура
+			И вт_выпуск.ХарактеристикаНоменклатуры = вт_продажиИтог.ХарактеристикаНоменклатуры
+		ЛЕВОЕ СОЕДИНЕНИЕ вт_Поступления КАК вт_Поступления
+		ПО вт_выпуск.Номенклатура = вт_Поступления.Номенклатура
+			И вт_выпуск.ХарактеристикаНоменклатуры = вт_Поступления.ХарактеристикаНоменклатуры
+		ЛЕВОЕ СОЕДИНЕНИЕ вт_ЦеныРозн КАК ЦенаПоХарактеристике
+		ПО вт_выпуск.Номенклатура = ЦенаПоХарактеристике.Номенклатура
+			И вт_выпуск.ХарактеристикаНоменклатуры = ЦенаПоХарактеристике.ХарактеристикаНоменклатуры
+		ЛЕВОЕ СОЕДИНЕНИЕ вт_ЦеныРозн КАК ЦенаПоНоменклатуре
+		ПО вт_выпуск.Номенклатура = ЦенаПоНоменклатуре.Номенклатура
+			И (ЦенаПоНоменклатуре.ХарактеристикаНоменклатуры = ЗНАЧЕНИЕ(Справочник.ХарактеристикиНоменклатуры.ПустаяСсылка))
+
+СГРУППИРОВАТЬ ПО
+	вт_выпуск.Номенклатура,
+	вт_выпуск.ХарактеристикаНоменклатуры</query>
+	</dataSet>
+	<calculatedField>
+		<dataPath>ОборотОпт</dataPath>
+		<expression>0</expression>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Оборот опт</v8:content>
+			</v8:item>
+		</title>
+		<appearance>
+			<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+				<dcscor:parameter>Формат</dcscor:parameter>
+				<dcscor:value xsi:type="xs:string">ЧДЦ=2</dcscor:value>
+			</dcscor:item>
+		</appearance>
+	</calculatedField>
+	<calculatedField>
+		<dataPath>ОборотРозн</dataPath>
+		<expression>0</expression>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Оборот розн</v8:content>
+			</v8:item>
+		</title>
+		<appearance>
+			<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+				<dcscor:parameter>Формат</dcscor:parameter>
+				<dcscor:value xsi:type="xs:string">ЧДЦ=2</dcscor:value>
+			</dcscor:item>
+		</appearance>
+	</calculatedField>
+	<calculatedField>
+		<dataPath>Опт</dataPath>
+		<expression>"Опт"</expression>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Опт</v8:content>
+			</v8:item>
+		</title>
+	</calculatedField>
+	<calculatedField>
+		<dataPath>Розница</dataPath>
+		<expression>"Розница"</expression>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Розница</v8:content>
+			</v8:item>
+		</title>
+	</calculatedField>
+	<totalField>
+		<dataPath>ПродОптКол</dataPath>
+		<expression>Сумма(ПродОптКол)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ПродОптСум</dataPath>
+		<expression>Сумма(ПродОптСум)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ПродРознКол</dataPath>
+		<expression>Сумма(ПродРознКол)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ПродРознСум</dataPath>
+		<expression>Сумма(ПродРознСум)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ОборотОпт</dataPath>
+		<expression>выбор когда сумма(выпопту) &gt; 0 тогда Сумма(ПродОптКол)/Сумма(ВыпОпту)*100 иначе 0 конец</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ОборотРозн</dataPath>
+		<expression>выбор когда сумма(выпрозн) &gt; 0 тогда Сумма(ПродРознКол)/Сумма(ВыпРозн)*100 иначе 0 конец</expression>
+	</totalField>
+	<totalField>
+		<dataPath>СсМат</dataPath>
+		<expression>Максимум(СсМат)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ЦенаОпт</dataPath>
+		<expression>Максимум(ЦенаОпт)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ВыпОпту</dataPath>
+		<expression>Сумма(ВыпОпту)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ВыпРозн</dataPath>
+		<expression>Сумма(ВыпРозн)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ПервоеПоступлениеОпт</dataPath>
+		<expression>Минимум(ПервоеПоступлениеОпт)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ПервоеПоступлениеРозн</dataPath>
+		<expression>Минимум(ПервоеПоступлениеРозн)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>ЦенаРозн</dataPath>
+		<expression>Максимум(ЦенаРозн)</expression>
+	</totalField>
+	<parameter>
+		<name>ЛанковаНВ</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Ланкова НВ</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.Контрагенты</v8:Type>
+		</valueType>
+		<value xsi:type="dcscor:DesignTimeValue">Справочник.Контрагенты.ПустаяСсылка</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<parameter>
+		<name>Организация</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Организация</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.Организации</v8:Type>
+		</valueType>
+		<useRestriction>false</useRestriction>
+		<availableValue>
+			<value xsi:type="dcscor:DesignTimeValue">Справочник.Организации.ПустаяСсылка</value>
+		</availableValue>
+		<valueListAllowed>true</valueListAllowed>
+	</parameter>
+	<parameter>
+		<name>Пустой</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Пустой</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.Контрагенты</v8:Type>
+		</valueType>
+		<value xsi:type="dcscor:DesignTimeValue">Справочник.Контрагенты.ПустаяСсылка</value>
+		<useRestriction>true</useRestriction>
+	</parameter>
+	<parameter>
+		<name>ОптовыеПокупатели</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Оптовые покупатели</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.Контрагенты</v8:Type>
+		</valueType>
+		<value xsi:type="dcscor:DesignTimeValue">Справочник.Контрагенты.ПустаяСсылка</value>
+		<useRestriction>false</useRestriction>
+		<valueListAllowed>true</valueListAllowed>
+	</parameter>
+	<parameter>
+		<name>НачалоПериода</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Начало периода</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>Date</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>НачалоПериода(&amp;ПериодПродаж.ДатаНачала, "День")</expression>
+	</parameter>
+	<parameter>
+		<name>КонецПериода</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Конец периода</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>Date</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>КонецПериода(&amp;ПериодПродаж.ДатаОкончания, "День")</expression>
+	</parameter>
+	<parameter>
+		<name>ОптовыйСклад</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Оптовый склад</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.Склады</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<parameter>
+		<name>РозничныйВидСклада</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Розничный вид склада</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:EnumRef.ВидыСкладов</v8:Type>
+		</valueType>
+		<value xsi:type="dcscor:DesignTimeValue">Перечисление.ВидыСкладов.Розничный</value>
+		<useRestriction>true</useRestriction>
+	</parameter>
+	<parameter>
+		<name>ПериодПродаж</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Период продаж</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>v8:StandardPeriod</v8:Type>
+		</valueType>
+		<value xsi:type="v8:StandardPeriod">
+			<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+			<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+			<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+		</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<parameter>
+		<name>ДатаРозничнойЦены</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Дата розничной цены</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>Date</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>false</useRestriction>
+	</parameter>
+	<parameter>
+		<name>Период</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Дата среза цен</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">3999-12-31T23:59:59</value>
+		<useRestriction>true</useRestriction>
+		<expression>ВЫБОР КОГДА &amp;ДатаРозничнойЦены &gt; ДАТАВРЕМЯ(1, 1, 1) ТОГДА КонецПериода(&amp;ДатаРозничнойЦены, &quot;День&quot;) ИНАЧЕ ДАТАВРЕМЯ(3999, 12, 31, 23, 59, 59) КОНЕЦ</expression>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="xs:string">Основной</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Номенклатура</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ХарактеристикаНоменклатуры</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СсМат</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ЦенаОпт</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ЦенаРозн</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ВыпОпту</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ВыпРозн</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ПродОптКол</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ПродОптСум</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ПродРознКол</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ПродРознСум</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ОборотОпт</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ОборотРозн</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:filter>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">ХарактеристикаНоменклатуры.Наименование</dcsset:left>
+					<dcsset:comparisonType>Contains</dcsset:comparisonType>
+					<dcsset:right xsi:type="xs:string">V, Y19</dcsset:right>
+				</dcsset:item>
+			</dcsset:filter>
+			<dcsset:dataParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ЛанковаНВ</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:DesignTimeValue">Справочник.Контрагенты.ПустаяСсылка</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Организация</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:DesignTimeValue">Справочник.Организации.ПустаяСсылка</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ОптовыеПокупатели</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:DesignTimeValue">Справочник.Контрагенты.ПустаяСсылка</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ПериодПродаж</dcscor:parameter>
+					<dcscor:value xsi:type="v8:StandardPeriod">
+						<v8:variant xsi:type="v8:StandardPeriodVariant">ThisQuarter</v8:variant>
+					</dcscor:value>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:use>false</dcscor:use>
+					<dcscor:parameter>ДатаРозничнойЦены</dcscor:parameter>
+					<dcscor:value xsi:type="xs:dateTime">0001-01-01T00:00:00</dcscor:value>
+				</dcscor:item>
+			</dcsset:dataParameters>
+			<dcsset:order>
+				<dcsset:item xsi:type="dcsset:OrderItemField">
+					<dcsset:field>Номенклатура</dcsset:field>
+					<dcsset:orderType>Asc</dcsset:orderType>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:OrderItemField">
+					<dcsset:field>ХарактеристикаНоменклатуры</dcsset:field>
+					<dcsset:orderType>Asc</dcsset:orderType>
+				</dcsset:item>
+			</dcsset:order>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>ГоризонтальноеРасположениеОбщихИтогов</dcscor:parameter>
+					<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemTable">
+				<dcsset:column>
+					<dcsset:name>Опт</dcsset:name>
+					<dcsset:groupItems>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>Опт</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+					</dcsset:groupItems>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto">
+							<dcsset:use>false</dcsset:use>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>Опт</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>СсМат</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>ЦенаОпт</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>ВыпОпту</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>ПервоеПоступлениеОпт</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>ПродОптКол</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>ПродОптСум</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>ОборотОпт</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:outputParameters>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>РасположениеОбщихИтогов</dcscor:parameter>
+							<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
+						</dcscor:item>
+					</dcsset:outputParameters>
+				</dcsset:column>
+				<dcsset:column>
+					<dcsset:name>Розн</dcsset:name>
+					<dcsset:groupItems>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>Розница</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+					</dcsset:groupItems>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto">
+							<dcsset:use>false</dcsset:use>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>Розница</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>ЦенаРозн</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>ВыпРозн</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>ПервоеПоступлениеРозн</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>ПродРознКол</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>ПродРознСум</dcsset:field>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:SelectedItemField">
+							<dcsset:field>ОборотРозн</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:outputParameters>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>РасположениеОбщихИтогов</dcscor:parameter>
+							<dcscor:value xsi:type="dcscor:DataCompositionTotalPlacement">None</dcscor:value>
+						</dcscor:item>
+					</dcsset:outputParameters>
+				</dcsset:column>
+				<dcsset:row>
+					<dcsset:groupItems>
+						<dcsset:item xsi:type="dcsset:GroupItemField">
+							<dcsset:field>Номенклатура</dcsset:field>
+							<dcsset:groupType>Items</dcsset:groupType>
+							<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+							<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+							<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+						</dcsset:item>
+					</dcsset:groupItems>
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+					</dcsset:selection>
+					<dcsset:item>
+						<dcsset:groupItems>
+							<dcsset:item xsi:type="dcsset:GroupItemField">
+								<dcsset:field>ХарактеристикаНоменклатуры</dcsset:field>
+								<dcsset:groupType>Items</dcsset:groupType>
+								<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+								<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+								<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+							</dcsset:item>
+						</dcsset:groupItems>
+						<dcsset:order>
+							<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+						</dcsset:order>
+						<dcsset:selection>
+							<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+						</dcsset:selection>
+					</dcsset:item>
+				</dcsset:row>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

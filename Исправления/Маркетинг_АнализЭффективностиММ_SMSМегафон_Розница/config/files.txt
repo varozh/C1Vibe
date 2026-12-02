@@ -1,0 +1,12 @@
+﻿Configuration.xml
+DataProcessors\БЛ_АРММаркетингSMSМегафон.xml
+DataProcessors\БЛ_АРММаркетингSMSМегафон\Forms\Форма.xml
+DataProcessors\БЛ_АРММаркетингSMSМегафон\Forms\Форма\Ext\Form.bin
+Interfaces\Полный.xml
+Interfaces\Полный\Ext\Interface.bin
+Reports\БЛ_АнализЭффективностиММ.xml
+Reports\БЛ_АнализЭффективностиММ\Ext\ObjectModule.bsl
+Reports\БЛ_АнализЭффективностиММ\Forms\ФормаОтчета.xml
+Reports\БЛ_АнализЭффективностиММ\Forms\ФормаОтчета\Ext\Form.bin
+Reports\БЛ_АнализЭффективностиММ\Templates\ОсновнаяСхемаКомпоновкиДанных.xml
+Reports\БЛ_АнализЭффективностиММ\Templates\ОсновнаяСхемаКомпоновкиДанных\Ext\Template.xml
